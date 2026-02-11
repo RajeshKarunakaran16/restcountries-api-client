@@ -25,6 +25,10 @@ def get_country_info(country_name=None):
     except requests.RequestException as e:
         print(f"Error fetching data: {e}")
         return
+    
+    except Exception as e:
+        print(f"An error occurred: {e}")
+        return
 
     normalized_name = normalize_country_name(country_name)
 
